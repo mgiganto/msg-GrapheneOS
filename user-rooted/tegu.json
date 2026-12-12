@@ -1,13 +1,8 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026111300/tegu-ota_update-2026111300-user-rooted.zip",
-    "location_csig": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026111300/tegu-ota_update-2026111300-user-rooted.zip.csig"
+    "location_ota": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026120600/tegu-ota_update-2026120600-user-rooted.zip",
+    "location_csig": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026120600/tegu-ota_update-2026120600-user-rooted.zip.csig"
   },
-  "incremental": {
-    "204a497c33cbad6f73f63b424364c6ebbf0b24359728327bf8f1bb5ebfdeaa37": {
-      "location_ota": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026111300/tegu-incremental-2026110800-2026111300-user-rooted.zip",
-      "location_csig": "https://github.com/mgiganto/msg-GrapheneOS/releases/download/2026111300/tegu-incremental-2026110800-2026111300-user-rooted.zip.csig"
-    }
-  }
+  "incremental": {}
 }
